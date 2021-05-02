@@ -1,6 +1,6 @@
 ## [[Home]]
 ### Tutorials
-* [Installation]
+* [Installation](https://github.com/sherrardTr4129/LoCoBot-Telenursing-Platform/wiki/Installation)
 
 #### Startup
 * [Simulation]
