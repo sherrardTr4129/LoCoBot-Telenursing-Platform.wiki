@@ -1,0 +1,1 @@
+This page will describe how to start up the software and connect to the real robot.  Need to confirm steps with Trevor.
