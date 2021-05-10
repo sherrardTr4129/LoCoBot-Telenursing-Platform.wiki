@@ -23,12 +23,15 @@ We've included several parameters that you can set from the command line with th
     <arg name="use_camera" default="true"/>
 
 You can choose whether you want to start RViz for visualization:
+
     <arg name="use_rviz" default="true"/>
 
 If you're running the simulation, you'll want to leave this at the default; to connect with the real robot, you'll set it to false:
+
     <arg name="use_sim" default="true"/>
 
 Finally, these parameters are the ones you'll likely want to change regularly:
+
     <arg name="use_laser" default="true"/>
     <arg name="world_name" default="hospital"/>
     <arg name="world_file" default="$(find tn_locobot_gazebo)/worlds/$(arg world_name).world"/>
