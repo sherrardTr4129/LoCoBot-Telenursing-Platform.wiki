@@ -44,4 +44,11 @@ The "world_name" and "world_file" arguments work together.  If you want to spawn
 
 The "world_file" argument allows you to pass an entire filepath to the launch file, in case you want to launch in a world from a different package.
 
+## File structure for the simulation
 
+
+
+
+## What's next?
+
+Now that you have the simulation running locally, you can interact with it from the command line (don't forget to source your new terminal!) or start up the web server interface via the methods described in the [local](https://github.com/sherrardTr4129/LoCoBot-Telenursing-Platform/wiki/Local-Web-Interface) or [remote](https://github.com/sherrardTr4129/LoCoBot-Telenursing-Platform/wiki/Remote-Web-Server) tutorials.
