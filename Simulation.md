@@ -46,8 +46,25 @@ The "world_file" argument allows you to pass an entire filepath to the launch fi
 
 ## File structure for the simulation
 
+### URDF 
 
+The "tn_locobot_description" package contains the modified URDF with code to simulate the laser rangefinder.  If running with "use_laser" = "true" (the default), this URDF will be spawned.  Otherwise, the baseline URDF is spawned.  This is actually triggered within the "gazebo_locobot.launch" file.
 
+### Launch files
+
+In order to make modifications at the appropriate place for the laser rangefinder, we've had to create our own structure mirroring that of the baseline pyrobot implementation.  The launch structure is something like this:
+
+- locobot_hospital_all.launch
+-- set environment variables
+-- start video server and flask bridge nodes
+-- start control node with laser on/off argument
+-- tn_locobot_ctrl/launch/main.launch
+--- starts generic control nodes (turtlebot base, and such)
+--- starts move_base and moveit
+--- locobot_gazebo/launch/gazebo_locobot_control.launch
+---- starts gazebo and controllers...?
+
+--- tn_locobot_control/launch/gazebo_locobot.launch
 
 ## What's next?
 
