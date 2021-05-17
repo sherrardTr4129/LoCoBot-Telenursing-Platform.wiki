@@ -54,17 +54,19 @@ The "tn_locobot_description" package contains the modified URDF with code to sim
 
 In order to make modifications at the appropriate place for the laser rangefinder, we've had to create our own structure mirroring that of the baseline pyrobot implementation.  The launch structure is something like this:
 
-- locobot_hospital_all.launch
--- set environment variables
--- start video server and flask bridge nodes
--- start control node with laser on/off argument
--- tn_locobot_ctrl/launch/main.launch
---- starts generic control nodes (turtlebot base, and such)
---- starts move_base and moveit
---- locobot_gazebo/launch/gazebo_locobot_control.launch
----- starts gazebo and controllers...?
-
---- tn_locobot_control/launch/gazebo_locobot.launch
+* locobot_hospital_all.launch
+    * set environment variables
+    * start video server and flask bridge nodes
+    * start control node with laser on/off argument
+    * tn_locobot_ctrl/launch/main.launch
+        * starts generic control nodes (turtlebot base, and such)
+        * starts move_base and moveit
+        * locobot_gazebo/launch/gazebo_locobot_control.launch
+            * starts controllers
+        * tn_locobot_control/launch/gazebo_locobot.launch
+            * spawns robot
+            * tn_locobot_control/launch/basic_world.launch
+                * starts Gazebo and launches the appropriate world file 
 
 ## What's next?
 
